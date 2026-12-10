@@ -10,7 +10,7 @@ Personal portfolio for an AI & ML student at Madhav Institute of Science and Tec
 - GitHub repository sync and project import. Gallery selections are saved in the visitor's browser using local storage.
 - LeetCode activity calendars with year selection, solved counts, and recent accepted submissions.
 - GitHub contribution calendars with historical year selection, a rolling current view, daily counts, and refresh controls.
-- One-page PDF resume available at `/resume.pdf`.
+- Supplied PDF resume available at `/gaurav-resume-969350c0.pdf` (also available at `/resume.pdf`).
 - Scroll isolation for menus and dialogs.
 
 ## Stack
@@ -68,7 +68,7 @@ scripts/build_resume.py           PDF generation script
 - Update profile details, social links, education, and fallback projects in `src/data/resumeData.ts`.
 - Section copy and skill lists also live directly in `src/components/sections/`; update those when changing profile content.
 - Configure activity usernames in `src/app/api/leetcode/route.ts`, `src/app/api/github-activity/route.ts`, and the profile links in `src/components/ui/ContributionCalendar.tsx`.
-- Replace `public/resume.pdf` to change the download. To regenerate the current layout, edit `scripts/build_resume.py` and run:
+- To change the download, add the supplied PDF under a new filename in `public/`, update `resumeUrl` in `src/data/resumeData.ts`, and replace `public/resume.pdf` for existing links. A new filename avoids cached downloads. The optional generator below overwrites only `public/resume.pdf`; it does not replace the supplied PDF used by the download buttons. To generate a resume from the older layout, edit `scripts/build_resume.py` and run:
 
 ```bash
 python -m pip install reportlab pypdf

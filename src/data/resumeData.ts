@@ -43,7 +43,7 @@ export const personalProfile: PersonalProfile = {
   availability: 'Open to internships and collaborations',
   bioShort: 'I am studying Artificial Intelligence and Machine Learning at Madhav Institute of Science and Technology in Gwalior. I build research tools, machine learning experiments, and backend applications.',
   bioDetailed: 'My recent work includes RogueAI, a RAG research application, and Rail Setu, a railway maintenance coordination platform. Outside projects, I practice data structures and algorithms in C++. I also enjoy running and fitness.',
-  resumeUrl: '/resume.pdf',
+  resumeUrl: '/gaurav-resume-969350c0.pdf',
   socials: {
     github: 'https://github.com/ssh-gaurav',
     linkedin: 'https://www.linkedin.com/in/gaurav-singh-rajawat-44213b378/',
